@@ -1,17 +1,6 @@
-# Thư mục môi trường ảo và rác
-venv/
+node_modules
+.venv/
+.env
+dist/
 __pycache__/
 *.pyc
-*.pyd
-*.dll
-*.lib
-
-# Cấu hình dự án
-.env
-.vercel
-node_modules/
-build/
-dist/
-coverage/
-.DS_Store
-*.log
